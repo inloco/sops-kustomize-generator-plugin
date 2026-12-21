@@ -17,7 +17,7 @@ setup-environment:
 	export GO111MODULE='on'
 	mkdir -p ${MOD_PATH}
 	rmdir ${MOD_PATH}
-	ln -Fs ${SRC_PATH} ${MOD_PATH}
+	ln -s ${SRC_PATH} ${MOD_PATH}
 .PHONY: setup-environment
 
 build: plugin
